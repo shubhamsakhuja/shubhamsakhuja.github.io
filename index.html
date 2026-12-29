@@ -404,6 +404,49 @@
     border-top: 1px solid var(--border);
   }
 
+  .status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent3);
+    background: rgba(52,211,153,0.08);
+    border: 1px solid rgba(52,211,153,0.25);
+    padding: 4px 12px;
+    border-radius: 100px;
+    margin-bottom: 0.75rem;
+  }
+
+  .agent-flow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-top: 1rem;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  .agent-flow .step {
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border2);
+    color: var(--text);
+  }
+
+  .agent-flow .arrow { color: var(--accent); }
+
+  .agent-flow .critic {
+    border-color: rgba(245,158,11,0.35);
+    color: var(--warn);
+    background: rgba(245,158,11,0.06);
+  }
+
   .timeline {
     display: flex;
     flex-direction: column;
@@ -749,10 +792,13 @@
         I'm an <strong>AI Engineer and Data Engineering Leader</strong> with 7+ years designing data platforms, shipping applied-AI systems, and leading the teams that build them.
       </p>
       <p>
-        At <strong>Benson Radiology</strong>, I own the data engineering and applied-AI function across a 29-clinic network. I architect cloud-native ETL pipelines integrating RIS, PACS, billing, and external healthcare systems, and I lead the analytics roadmap that turns clinical, operational, and financial data into board-level decisions.
+        At <strong>Benson Radiology</strong>, I own the data engineering and applied-AI function across a 29-clinic network. I designed and architected the enterprise data architecture, integrating data from RIS, PACS, billing, and external platforms such as Snowflake, Databricks, and Google Cloud into a single governed source of truth, as I did earlier at <strong>Jones Radiology</strong>. I've automated dozens of manual processes and recurring reports, and I lead the analytics roadmap that turns clinical, operational, and financial data into insight-level reporting for executives, finance, clinicians, and practice partners.
       </p>
       <p>
         I've taken <strong>five AI systems from prototype to production</strong> end-to-end. RadiSearch lets clinical staff query 100,000+ radiology reports in plain English through a RAG pipeline, cutting retrieval from hours to under 30 seconds. My flagship, RetailMind, is a seven-agent LangGraph system with a custom MCP server and a LoRA-tuned evaluator.
+      </p>
+      <p>
+        <strong>Right now</strong> I'm building a multi-agent quoting system for an electrical contractor in Adelaide as an independent engagement. Agents read tender documents, scan CAD drawings, retrieve the relevant specs and pricing, count devices, and draft the quote, with a critic agent checking every step and the agents coordinating through an MCP server.
       </p>
       <p>
         My core stack spans <strong>Python, SQL, LangGraph, AWS Bedrock, Anthropic Claude, FastAPI, PostgreSQL, and Azure</strong>. I work like a pragmatic builder: take an unclear problem, shape it with users, ship a working system, and improve it iteratively while mentoring the people around me.
@@ -773,6 +819,31 @@
   <div class="timeline reveal">
 
     <div class="timeline-item">
+      <div class="timeline-date">Nov 2026 &ndash; Present</div>
+      <div class="timeline-line">
+        <div class="timeline-dot" style="background:var(--accent3); box-shadow:0 0 0 2px var(--accent3);"></div>
+        <div class="timeline-connector"></div>
+      </div>
+      <div class="timeline-body">
+        <div class="timeline-role">AI Architect (Independent Contract)</div>
+        <div class="timeline-company">Unknown Client &middot; Adelaide, SA &#127462;&#127482;</div>
+        <div class="timeline-desc">
+          Designing, building, and deploying an AI estimating system that turns tender packages and CAD drawings into client-ready quotes. A multi-agent LangGraph pipeline on Claude reads tender documents, scans drawings, retrieves specs and price data, counts devices, and drafts the quote, with a critic agent validating each stage and agents coordinating through a custom MCP server. Delivered in my own time alongside my full-time role.
+          <div class="tags" style="margin-top:0.75rem;">
+            <span class="tag blue">LangGraph</span>
+            <span class="tag blue">Anthropic Claude</span>
+            <span class="tag blue">MCP Server</span>
+            <span class="tag blue">Critic Agents</span>
+            <span class="tag purple">Document AI</span>
+            <span class="tag purple">CAD Drawing Analysis</span>
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
       <div class="timeline-date">Nov 2024 &ndash; Present</div>
       <div class="timeline-line">
         <div class="timeline-dot"></div>
@@ -782,15 +853,18 @@
         <div class="timeline-role">AI Engineer &amp; Data Analytics Manager</div>
         <div class="timeline-company">Benson Radiology &middot; Adelaide, SA &#127462;&#127482;</div>
         <div class="timeline-desc">
-          Lead the data engineering and applied-AI function across a 29-clinic radiology network, owning architecture, delivery, and the analytics roadmap. Built and deployed RadiSearch, a production RAG system that lets clinical staff query 100,000+ reports in plain English. Architected cloud-native ETL pipelines integrating RIS, PACS, billing, and external systems into PostgreSQL and Azure SQL with monitoring and alerting. Set data quality, governance, and security standards aligned with Australian healthcare privacy legislation, and partner with leadership on KPIs and capacity planning.
+          Lead the data engineering and applied-AI function across a 29-clinic radiology network, owning architecture, delivery, and the analytics roadmap. Designed and architected the enterprise data architecture from the ground up: a layered warehouse on PostgreSQL and Azure SQL that integrates data from RIS, PACS, billing, finance, and external platforms including Snowflake, Databricks, and Google Cloud into a single governed source of truth. Automated dozens of previously manual processes and recurring reports, from monthly finance and revenue packs to partner remuneration models and weekly operational snapshots, with scheduled pipelines, monitoring, and alerting. Produce insight-level reporting for the executive team, finance, clinical leads, and practice partners that drives pricing, capacity, and investment decisions. Built and deployed RadiSearch, a production RAG system that lets clinical staff query 100,000+ reports in plain English. Set data quality, governance, and security standards aligned with Australian healthcare privacy legislation.
           <div class="tags" style="margin-top:0.75rem;">
             <span class="tag blue">AWS Bedrock</span>
             <span class="tag blue">Anthropic Claude</span>
             <span class="tag blue">RAG</span>
             <span class="tag blue">LangGraph</span>
+            <span class="tag green">Data Architecture</span>
             <span class="tag green">ETL Architecture</span>
             <span class="tag green">PostgreSQL</span>
             <span class="tag green">Azure SQL</span>
+            <span class="tag green">Snowflake &middot; Databricks &middot; GCP Integration</span>
+            <span class="tag green">Process Automation</span>
             <span class="tag purple">FastAPI</span>
             <span class="tag">Power BI</span>
             <span class="tag">Team Leadership</span>
@@ -810,12 +884,15 @@
         <div class="timeline-role">Data Engineer / Data Analyst</div>
         <div class="timeline-company">Jones Radiology &middot; Adelaide, SA &#127462;&#127482;</div>
         <div class="timeline-desc">
-          Designed and maintained production data pipelines in Python and SQL feeding PostgreSQL and Azure SQL as the organisational source of truth. Architected data warehouse schemas and models that standardised clinical and financial data and powered all downstream analytics and BI. Built automated reporting in Power BI that delivered monthly insight to leadership, and improved pipeline reliability by resolving data quality issues, query bottlenecks, and schema inconsistencies across the clinic network.
+          Designed and architected the data architecture that became the organisational source of truth: production pipelines in Python and SQL feeding PostgreSQL and Azure SQL, with warehouse schemas and models that standardised clinical, operational, and financial data across the clinic network. Integrated data from RIS, billing, HR, and external sources, including Snowflake, Databricks, and Google Cloud feeds, into one consistent model that powered all downstream analytics and BI. Automated recurring reporting and manual reconciliation processes, and built Power BI reporting that delivered monthly, insight-level analysis to executives, finance, and clinical stakeholders for informed business decisions. Improved pipeline reliability by resolving data quality issues, query bottlenecks, and schema inconsistencies.
           <div class="tags" style="margin-top:0.75rem;">
+            <span class="tag green">Data Architecture</span>
             <span class="tag green">PostgreSQL</span>
             <span class="tag green">Azure SQL</span>
             <span class="tag green">Data Modelling</span>
             <span class="tag green">ETL Pipelines</span>
+            <span class="tag green">Snowflake &middot; Databricks &middot; GCP Integration</span>
+            <span class="tag">Report Automation</span>
             <span class="tag">Power BI</span>
             <span class="tag">Python</span>
             <span class="tag">SQL</span>
@@ -891,6 +968,48 @@
   <div class="section-label">03 &mdash; Projects</div>
   <div class="section-title">AI systems I've <em>built</em></div>
   <div class="projects-grid">
+
+    <div class="project-card reveal" style="grid-column: span 2; border-color: rgba(52,211,153,0.25);">
+      <div class="project-header">
+        <div class="project-icon" style="background: rgba(52,211,153,0.1); font-size:22px;">&#128208;</div>
+        <div class="project-links">
+          <span class="icon-link" title="Private client engagement" style="cursor:default;">&#128274;</span>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+        <div style="flex:1; min-width:260px;">
+          <div class="status-pill"><span class="dot"></span>In progress &middot; Client project &middot; Adelaide</div>
+          <div class="project-name">QuoteAI &mdash; Multi-Agent Estimating for Electrical Tenders</div>
+          <div class="project-desc">
+            Currently building for an electrical contractor in Adelaide as an independent engagement. A team of specialised agents takes a tender package from inbox to quote: one reads the tender documents and extracts scope and conditions, one scans the CAD drawings and identifies the devices on each sheet, one retrieves the matching specifications and pricing, one counts and reconciles device quantities across drawings, and one assembles the suggested quote. A critic agent reviews the output of every step before it is passed on, and the agents communicate and share tools through a custom MCP server, so each stage is auditable and an estimator can step in anywhere.
+          </div>
+          <div class="agent-flow">
+            <span class="step">Tender Reader</span><span class="arrow">&rarr;</span>
+            <span class="step">CAD Scanner</span><span class="arrow">&rarr;</span>
+            <span class="step">Retriever</span><span class="arrow">&rarr;</span>
+            <span class="step">Device Counter</span><span class="arrow">&rarr;</span>
+            <span class="step">Quote Builder</span>
+            <span class="arrow">&nbsp;&middot;&nbsp;</span>
+            <span class="step critic">Critic at every step</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-stack">
+        <div class="tags">
+          <span class="tag blue">LangGraph</span>
+          <span class="tag blue">Anthropic Claude</span>
+          <span class="tag blue">MCP Server</span>
+          <span class="tag blue">Multi-Agent</span>
+          <span class="tag blue">Critic Agents</span>
+          <span class="tag purple">Tender Document Parsing</span>
+          <span class="tag purple">CAD Drawing Analysis</span>
+          <span class="tag purple">RAG</span>
+          <span class="tag green">PostgreSQL</span>
+          <span class="tag">Python</span>
+          <span class="tag">FastAPI</span>
+        </div>
+      </div>
+    </div>
 
     <div class="project-card reveal" style="grid-column: span 2;">
       <div class="project-header">
@@ -974,6 +1093,40 @@
           <span class="tag">Chart.js</span>
           <span class="tag">BigQuery</span>
           <span class="tag">GitHub Actions CI/CD</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal" style="grid-column: span 2;">
+      <div class="project-header">
+        <div class="project-icon" style="background: rgba(52,211,153,0.1); font-size:22px;">&#127959;&#65039;</div>
+        <div class="project-links">
+          <span class="icon-link" title="Internal enterprise platform" style="cursor:default;">&#128274;</span>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+        <div style="flex:1; min-width:260px;">
+          <div class="project-name">Radiology Enterprise Data Platform &mdash; Architecture, Integration &amp; Automated Insight</div>
+          <div class="project-desc">
+            The data foundation beneath everything else, designed and architected across two radiology groups (Jones Radiology, then Benson Radiology's 29-clinic network). A layered warehouse on PostgreSQL and Azure SQL integrates data from RIS, PACS, billing, finance, HR, and external platforms including Snowflake, Databricks, and Google Cloud into a single governed model. Scheduled Python and SQL pipelines with monitoring and alerting replaced dozens of manual processes: monthly finance and revenue reporting, partner remuneration and RVU models, weekly exam and revenue snapshots, pricing analysis, and activity consolidation across sites. On top sits a suite of Power BI and automated Excel reports that deliver insight-level analysis to the executive team, finance, clinical leads, and practice partners, and that now also feeds the AI systems above.
+          </div>
+        </div>
+      </div>
+      <div class="project-stack">
+        <div class="tags">
+          <span class="tag green">Data Architecture</span>
+          <span class="tag green">PostgreSQL</span>
+          <span class="tag green">Azure SQL</span>
+          <span class="tag green">Data Modelling</span>
+          <span class="tag green">Snowflake &middot; Databricks &middot; GCP Integration</span>
+          <span class="tag green">ETL Pipelines</span>
+          <span class="tag purple">Python</span>
+          <span class="tag purple">SQL</span>
+          <span class="tag">Azure Data Factory</span>
+          <span class="tag">Power BI &middot; DAX</span>
+          <span class="tag">Process Automation</span>
+          <span class="tag">Executive Reporting</span>
+          <span class="tag">Data Governance</span>
         </div>
       </div>
     </div>
@@ -1109,7 +1262,7 @@
         <div class="contact-detail-icon" style="background:rgba(167,139,250,0.1)">&#128301;</div>
         <div>
           <div class="contact-detail-text">Currently building</div>
-          <div class="contact-detail-val">Enterprise AI Agents</div>
+          <div class="contact-detail-val">Multi-agent quoting system &middot; Adelaide client</div>
         </div>
       </div>
       <div class="contact-detail">
